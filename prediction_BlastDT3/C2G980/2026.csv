@@ -329,4 +329,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-11-24,True,22.1,True,19.7,True,81.0,True,C2G980,田頭村,23.8263,120.444175
 2026-11-25,True,21.1,True,18.3,True,77.0,True,C2G980,田頭村,23.8263,120.444175
 2026-11-26,True,25.2,True,21.3,True,80.0,True,C2G980,田頭村,23.8263,120.444175
-2026-11-27,False,,False,20.7,True,89.0,True,C2G980,田頭村,23.8263,120.444175
+2026-11-27,True,27.4,True,22.8,True,80.0,True,C2G980,田頭村,23.8263,120.444175
+2026-11-28,False,,False,21.4,True,71.0,False,C2G980,田頭村,23.8263,120.444175
