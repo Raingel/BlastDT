@@ -330,4 +330,6 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-11-25,False,21.1,True,18.9,True,70.0,False,CAG100,王功漁港,23.96824,120.32586
 2026-11-26,True,23.4,True,21.2,True,80.0,True,CAG100,王功漁港,23.96824,120.32586
 2026-11-27,True,24.7,True,22.7,True,82.0,True,CAG100,王功漁港,23.96824,120.32586
-2026-11-28,False,,False,22.6,True,76.0,True,CAG100,王功漁港,23.96824,120.32586
+2026-11-28,False,23.7,True,22.3,True,59.0,False,CAG100,王功漁港,23.96824,120.32586
+2026-11-29,False,24.4,True,21.1,True,57.0,False,CAG100,王功漁港,23.96824,120.32586
+2026-11-30,True,24.6,True,21.1,True,76.0,True,CAG100,王功漁港,23.96824,120.32586

@@ -330,3 +330,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-11-25,True,22.1,True,19.6,True,82.0,True,C0V860,南寮,22.7616,120.2339
 2026-11-26,True,24.5,True,21.9,True,80.0,True,C0V860,南寮,22.7616,120.2339
 2026-11-27,True,26.0,True,23.3,True,82.0,True,C0V860,南寮,22.7616,120.2339
+2026-11-28,False,26.6,True,23.1,True,60.0,False,C0V860,南寮,22.7616,120.2339
+2026-11-29,False,25.2,True,22.4,True,63.0,False,C0V860,南寮,22.7616,120.2339

@@ -330,4 +330,6 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-11-25,False,19.0,False,16.3,True,90.0,True,C2H9T0,名間竹圍,23.859914,120.637572
 2026-11-26,True,22.4,True,19.7,True,87.0,True,C2H9T0,名間竹圍,23.859914,120.637572
 2026-11-27,True,26.9,True,21.6,True,83.0,True,C2H9T0,名間竹圍,23.859914,120.637572
-2026-11-28,False,,False,19.5,True,74.0,True,C2H9T0,名間竹圍,23.859914,120.637572
+2026-11-28,False,25.2,True,19.5,True,61.0,False,C2H9T0,名間竹圍,23.859914,120.637572
+2026-11-29,False,25.6,True,19.4,True,68.0,False,C2H9T0,名間竹圍,23.859914,120.637572
+2026-11-30,True,25.9,True,19.9,True,74.0,True,C2H9T0,名間竹圍,23.859914,120.637572
