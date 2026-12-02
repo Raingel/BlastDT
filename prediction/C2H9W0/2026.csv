@@ -334,3 +334,5 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-11-28,False,23.5,True,1.0,79.0,False,0.0,C2H9W0,大坪頂農水,24.043122,120.932781
 2026-11-29,False,24.2,True,1.0,71.0,False,0.0,C2H9W0,大坪頂農水,24.043122,120.932781
 2026-11-30,True,23.8,True,1.0,81.0,True,1.0,C2H9W0,大坪頂農水,24.043122,120.932781
+2026-12-01,False,24.5,True,1.0,77.0,False,0.0,C2H9W0,大坪頂農水,24.043122,120.932781
+2026-12-02,,,,,93.0,True,1.0,C2H9W0,大坪頂農水,24.043122,120.932781

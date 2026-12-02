@@ -334,3 +334,5 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-11-28,False,21.6,False,0.0,75.0,False,0.0,C2I090,鳳凰,23.728081,120.787347
 2026-11-29,False,21.3,False,0.0,71.0,False,0.0,C2I090,鳳凰,23.728081,120.787347
 2026-11-30,False,21.2,False,0.0,87.0,True,1.0,C2I090,鳳凰,23.728081,120.787347
+2026-12-01,False,22.5,False,0.0,82.0,True,1.0,C2I090,鳳凰,23.728081,120.787347
+2026-12-02,,,,,85.0,True,1.0,C2I090,鳳凰,23.728081,120.787347

@@ -334,3 +334,5 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-11-28,False,21.9,False,0.0,76.0,False,0.0,C2FA00,烏石坑,24.273503,120.947617
 2026-11-29,False,23.3,False,0.0,71.0,False,0.0,C2FA00,烏石坑,24.273503,120.947617
 2026-11-30,False,21.6,False,0.0,86.0,True,1.0,C2FA00,烏石坑,24.273503,120.947617
+2026-12-01,False,22.5,False,0.0,73.0,False,0.0,C2FA00,烏石坑,24.273503,120.947617
+2026-12-02,,,,,74.0,False,0.0,C2FA00,烏石坑,24.273503,120.947617

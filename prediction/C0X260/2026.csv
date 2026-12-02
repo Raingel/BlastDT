@@ -333,3 +333,5 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-11-27,True,25.35,True,1.0,80.0,True,1.0,C0X260,後壁,23.366358,120.362326
 2026-11-28,False,26.3,True,1.0,58.0,False,0.0,C0X260,後壁,23.366358,120.362326
 2026-11-29,False,27.2,True,1.0,62.0,False,0.0,C0X260,後壁,23.366358,120.362326
+2026-11-30,False,27.0,True,1.0,74.0,False,0.0,C0X260,後壁,23.366358,120.362326
+2026-12-01,False,27.4,True,1.0,76.0,False,0.0,C0X260,後壁,23.366358,120.362326

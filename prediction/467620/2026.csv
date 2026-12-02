@@ -334,3 +334,4 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-11-28,False,22.2,False,0.0,84.0,True,1.0,467620,蘭嶼,22.0369,121.55843
 2026-11-29,False,20.9,False,0.0,69.0,False,0.0,467620,蘭嶼,22.0369,121.55843
 2026-11-30,False,23.1,False,0.0,80.0,True,1.0,467620,蘭嶼,22.0369,121.55843
+2026-12-01,True,24.3,True,1.0,90.0,True,1.0,467620,蘭嶼,22.0369,121.55843

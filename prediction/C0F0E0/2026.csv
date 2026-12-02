@@ -333,3 +333,5 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-11-27,False,5.3,False,0.0,86.0,True,1.0,C0F0E0,南湖圈谷,24.363714,121.444667
 2026-11-28,False,5.9,False,0.0,60.0,False,0.0,C0F0E0,南湖圈谷,24.363714,121.444667
 2026-11-29,False,6.5,False,0.0,24.0,False,0.0,C0F0E0,南湖圈谷,24.363714,121.444667
+2026-11-30,,,,,33.0,False,0.0,C0F0E0,南湖圈谷,24.363714,121.444667
+2026-12-01,,,,,60.0,False,0.0,C0F0E0,南湖圈谷,24.363714,121.444667

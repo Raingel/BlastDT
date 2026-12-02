@@ -334,3 +334,5 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-11-28,False,23.7,True,1.0,59.0,False,0.0,CAG100,王功漁港,23.96824,120.32586
 2026-11-29,False,24.4,True,1.0,57.0,False,0.0,CAG100,王功漁港,23.96824,120.32586
 2026-11-30,False,24.6,True,1.0,76.0,False,0.0,CAG100,王功漁港,23.96824,120.32586
+2026-12-01,False,25.1,True,1.0,79.0,False,0.0,CAG100,王功漁港,23.96824,120.32586
+2026-12-02,,,,,89.0,True,1.0,CAG100,王功漁港,23.96824,120.32586
