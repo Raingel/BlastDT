@@ -333,3 +333,4 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-11-28,True,21.9,True,21.1,True,77.0,True,467610,成功,23.097486,121.373428
 2026-11-29,False,23.3,True,20.9,True,60.0,False,467610,成功,23.097486,121.373428
 2026-11-30,False,25.8,True,20.5,True,70.0,False,467610,成功,23.097486,121.373428
+2026-12-01,False,27.6,True,22.0,True,73.0,False,467610,成功,23.097486,121.373428

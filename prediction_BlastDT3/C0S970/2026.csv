@@ -332,3 +332,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-11-27,True,25.6,True,23.5,True,87.0,True,C0S970,加津林,22.416211,120.926942
 2026-11-28,True,24.0,True,22.2,True,80.0,True,C0S970,加津林,22.416211,120.926942
 2026-11-29,False,24.1,True,22.4,True,59.0,False,C0S970,加津林,22.416211,120.926942
+2026-11-30,False,24.7,True,22.0,True,65.0,False,C0S970,加津林,22.416211,120.926942
+2026-12-01,False,26.2,True,23.5,True,67.0,False,C0S970,加津林,22.416211,120.926942

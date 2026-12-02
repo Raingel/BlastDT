@@ -332,3 +332,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-11-27,True,26.5,True,22.5,True,83.0,True,C0K440,二崙,23.772797,120.408944
 2026-11-28,False,24.7,True,21.1,True,55.0,False,C0K440,二崙,23.772797,120.408944
 2026-11-29,False,26.5,True,20.2,True,61.0,False,C0K440,二崙,23.772797,120.408944
+2026-11-30,True,25.4,True,20.8,True,78.0,True,C0K440,二崙,23.772797,120.408944
+2026-12-01,True,26.7,True,21.0,True,80.0,True,C0K440,二崙,23.772797,120.408944

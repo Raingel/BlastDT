@@ -332,3 +332,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-11-27,True,29.4,True,24.3,True,77.0,True,C0V760,橋頭,22.757806,120.30575
 2026-11-28,False,26.9,True,23.5,True,63.0,False,C0V760,橋頭,22.757806,120.30575
 2026-11-29,False,27.7,True,23.3,True,63.0,False,C0V760,橋頭,22.757806,120.30575
+2026-11-30,False,28.5,True,23.3,True,71.0,False,C0V760,橋頭,22.757806,120.30575
+2026-12-01,False,29.1,True,23.5,True,71.0,False,C0V760,橋頭,22.757806,120.30575
