@@ -334,4 +334,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-11-29,False,23.3,True,14.9,True,71.0,False,C2FA00,烏石坑,24.273503,120.947617
 2026-11-30,True,21.6,True,14.8,True,86.0,True,C2FA00,烏石坑,24.273503,120.947617
 2026-12-01,False,22.5,True,15.4,True,73.0,False,C2FA00,烏石坑,24.273503,120.947617
-2026-12-02,False,,False,14.0,True,74.0,True,C2FA00,烏石坑,24.273503,120.947617
+2026-12-02,False,24.2,True,16.8,True,68.0,False,C2FA00,烏石坑,24.273503,120.947617
+2026-12-03,False,,False,15.5,True,62.0,False,C2FA00,烏石坑,24.273503,120.947617
