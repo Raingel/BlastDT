@@ -335,3 +335,4 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-11-29,False,20.7,False,0.0,49.0,False,0.0,C0I010,廬山,24.033311,121.181808
 2026-11-30,False,20.1,False,0.0,53.0,False,0.0,C0I010,廬山,24.033311,121.181808
 2026-12-01,False,20.9,False,0.0,40.0,False,0.0,C0I010,廬山,24.033311,121.181808
+2026-12-02,False,23.7,True,1.0,48.0,False,0.0,C0I010,廬山,24.033311,121.181808

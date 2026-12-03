@@ -335,3 +335,4 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-11-29,False,24.5,True,1.0,57.0,False,0.0,C0N050,蚵寮,23.301,120.1104
 2026-11-30,True,25.0,True,1.0,84.0,True,1.0,C0N050,蚵寮,23.301,120.1104
 2026-12-01,True,25.3,True,1.0,84.0,True,1.0,C0N050,蚵寮,23.301,120.1104
+2026-12-02,True,25.1,True,1.0,91.0,True,1.0,C0N050,蚵寮,23.301,120.1104
