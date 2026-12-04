@@ -336,3 +336,4 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-11-30,False,28.2,True,1.0,72.0,False,0.0,C0AI00,五股,25.07445,121.42728
 2026-12-01,True,30.1,True,1.0,80.0,True,1.0,C0AI00,五股,25.07445,121.42728
 2026-12-02,True,30.6,True,1.0,86.0,True,1.0,C0AI00,五股,25.07445,121.42728
+2026-12-03,True,28.6,True,1.0,86.0,True,1.0,C0AI00,五股,25.07445,121.42728

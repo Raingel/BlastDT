@@ -336,3 +336,4 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-11-30,False,20.900000000000002,False,0.0,83.0,True,1.0,C0UB70,太平山中間站,24.542003,121.513453
 2026-12-01,False,22.1,False,0.0,81.0,True,1.0,C0UB70,太平山中間站,24.542003,121.513453
 2026-12-02,True,24.5,True,1.0,80.0,True,1.0,C0UB70,太平山中間站,24.542003,121.513453
+2026-12-03,False,26.6,True,1.0,65.0,False,0.0,C0UB70,太平山中間站,24.542003,121.513453
