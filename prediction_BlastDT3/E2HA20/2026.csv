@@ -335,4 +335,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-11-30,False,18.8,False,6.8,True,65.0,False,E2HA20,林試畢祿溪站,24.226944,121.308522
 2026-12-01,False,20.3,False,8.9,True,67.0,False,E2HA20,林試畢祿溪站,24.226944,121.308522
 2026-12-02,True,21.9,True,9.6,True,77.0,True,E2HA20,林試畢祿溪站,24.226944,121.308522
-2026-12-03,False,,False,5.1,True,92.0,True,E2HA20,林試畢祿溪站,24.226944,121.308522
+2026-12-03,True,23.9,True,10.3,True,74.0,True,E2HA20,林試畢祿溪站,24.226944,121.308522
+2026-12-04,False,,False,5.4,True,89.0,True,E2HA20,林試畢祿溪站,24.226944,121.308522
