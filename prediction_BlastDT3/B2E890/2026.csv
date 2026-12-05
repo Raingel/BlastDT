@@ -336,4 +336,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-01,True,25.5,True,18.4,True,89.0,True,B2E890,畜試北區分所,24.527806,120.770972
 2026-12-02,True,26.9,True,19.3,True,92.0,True,B2E890,畜試北區分所,24.527806,120.770972
 2026-12-03,True,27.2,True,20.1,True,90.0,True,B2E890,畜試北區分所,24.527806,120.770972
-2026-12-04,False,,False,16.6,True,99.0,True,B2E890,畜試北區分所,24.527806,120.770972
+2026-12-04,True,29.4,True,21.2,True,88.0,True,B2E890,畜試北區分所,24.527806,120.770972
+2026-12-05,False,,False,19.4,True,99.0,True,B2E890,畜試北區分所,24.527806,120.770972
