@@ -338,4 +338,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-03,False,29.2,True,22.3,True,49.0,False,C2F990,摩天嶺,24.322458,120.936819
 2026-12-04,False,28.5,True,21.6,True,55.0,False,C2F990,摩天嶺,24.322458,120.936819
 2026-12-05,False,27.8,True,20.9,True,65.0,False,C2F990,摩天嶺,24.322458,120.936819
-2026-12-06,False,,False,19.6,True,74.0,True,C2F990,摩天嶺,24.322458,120.936819
+2026-12-06,False,27.1,True,21.7,True,66.0,False,C2F990,摩天嶺,24.322458,120.936819
+2026-12-07,True,27.7,True,21.7,True,74.0,True,C2F990,摩天嶺,24.322458,120.936819

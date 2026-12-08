@@ -338,3 +338,4 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-03,True,30.7,True,23.6,True,82.0,True,C0V400,阿公店,22.804194,120.355528
 2026-12-04,True,30.95,True,24.0,True,86.0,True,C0V400,阿公店,22.804194,120.355528
 2026-12-05,True,31.2,True,26.2,True,80.0,True,C0V400,阿公店,22.804194,120.355528
+2026-12-06,False,,False,28.3,True,71.0,False,C0V400,阿公店,22.804194,120.355528
