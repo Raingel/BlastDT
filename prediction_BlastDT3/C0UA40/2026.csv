@@ -340,3 +340,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-05,True,25.9,True,20.1,True,74.0,True,C0UA40,西德山,24.560647,121.752608
 2026-12-06,True,27.2,True,20.6,True,83.0,True,C0UA40,西德山,24.560647,121.752608
 2026-12-07,True,25.0,True,20.0,True,90.0,True,C0UA40,西德山,24.560647,121.752608
+2026-12-08,True,23.3,True,19.4,True,95.0,True,C0UA40,西德山,24.560647,121.752608
+2026-12-09,False,19.8,False,17.4,True,98.0,True,C0UA40,西德山,24.560647,121.752608
