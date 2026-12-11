@@ -343,3 +343,4 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-12-07,True,25.5,True,1.0,83.0,True,1.0,72D080,桃改五峰分場,24.612194,121.157167
 2026-12-08,True,24.2,True,1.0,87.0,True,1.0,72D080,桃改五峰分場,24.612194,121.157167
 2026-12-09,True,23.9,True,1.0,91.0,True,1.0,72D080,桃改五峰分場,24.612194,121.157167
+2026-12-10,False,18.9,False,0.0,98.0,True,1.0,72D080,桃改五峰分場,24.612194,121.157167
