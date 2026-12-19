@@ -348,4 +348,6 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-13,True,26.3,True,20.9,True,89.0,True,C0U980,坪林石牌,24.86478,121.77396
 2026-12-14,False,17.8,False,15.2,True,95.0,True,C0U980,坪林石牌,24.86478,121.77396
 2026-12-15,False,15.2,False,13.7,True,95.0,True,C0U980,坪林石牌,24.86478,121.77396
-2026-12-16,False,,False,15.8,True,97.0,True,C0U980,坪林石牌,24.86478,121.77396
+2026-12-16,False,16.85,False,15.8,True,97.0,True,C0U980,坪林石牌,24.86478,121.77396
+2026-12-17,False,18.5,False,16.5,True,97.0,True,C0U980,坪林石牌,24.86478,121.77396
+2026-12-18,True,22.4,True,18.2,True,98.0,True,C0U980,坪林石牌,24.86478,121.77396

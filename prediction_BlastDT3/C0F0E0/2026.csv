@@ -348,4 +348,6 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-13,False,6.3,False,5.2,True,92.0,True,C0F0E0,南湖圈谷,24.363714,121.444667
 2026-12-14,False,6.55,False,4.4,True,72.0,False,C0F0E0,南湖圈谷,24.363714,121.444667
 2026-12-15,False,6.8,False,4.6,True,26.0,False,C0F0E0,南湖圈谷,24.363714,121.444667
-2026-12-16,False,,False,4.4,True,53.0,False,C0F0E0,南湖圈谷,24.363714,121.444667
+2026-12-16,False,5.5,False,4.4,True,53.0,False,C0F0E0,南湖圈谷,24.363714,121.444667
+2026-12-17,False,4.2,False,3.3,True,100.0,True,C0F0E0,南湖圈谷,24.363714,121.444667
+2026-12-18,False,,False,4.5,True,90.0,True,C0F0E0,南湖圈谷,24.363714,121.444667

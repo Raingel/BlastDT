@@ -349,3 +349,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-14,True,21.5,True,18.1,True,91.0,True,C0B020,基隆嶼,25.19141,121.78391
 2026-12-15,False,18.0,False,17.5,True,83.0,True,C0B020,基隆嶼,25.19141,121.78391
 2026-12-16,False,20.3,False,19.3,True,91.0,True,C0B020,基隆嶼,25.19141,121.78391
+2026-12-17,False,20.4,False,19.3,True,99.0,True,C0B020,基隆嶼,25.19141,121.78391
+2026-12-18,True,24.7,True,20.4,True,99.0,True,C0B020,基隆嶼,25.19141,121.78391
