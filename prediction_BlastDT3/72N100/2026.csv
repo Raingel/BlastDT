@@ -351,4 +351,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-16,True,27.7,True,20.6,True,81.0,True,72N100,臺南農改場,23.0605,120.342194
 2026-12-17,True,28.0,True,22.0,True,81.0,True,72N100,臺南農改場,23.0605,120.342194
 2026-12-18,True,28.8,True,22.4,True,84.0,True,72N100,臺南農改場,23.0605,120.342194
-2026-12-19,False,,False,20.1,True,88.0,True,72N100,臺南農改場,23.0605,120.342194
+2026-12-19,True,23.4,True,21.0,True,92.0,True,72N100,臺南農改場,23.0605,120.342194
+2026-12-20,False,,False,19.1,True,95.0,True,72N100,臺南農改場,23.0605,120.342194
