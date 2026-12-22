@@ -352,3 +352,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-17,True,20.9,True,19.8,True,91.0,True,C0G620,芬園,24.015678,120.6213
 2026-12-18,True,26.4,True,20.6,True,88.0,True,C0G620,芬園,24.015678,120.6213
 2026-12-19,True,23.6,True,19.8,True,91.0,True,C0G620,芬園,24.015678,120.6213
+2026-12-20,False,,False,13.3,True,88.0,True,C0G620,芬園,24.015678,120.6213
+2026-12-21,False,,False,13.7,True,81.0,True,C0G620,芬園,24.015678,120.6213

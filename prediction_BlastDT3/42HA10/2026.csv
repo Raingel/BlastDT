@@ -352,4 +352,6 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-17,True,20.7,True,16.1,True,81.0,True,42HA10,萬大發電廠,23.978875,121.139639
 2026-12-18,True,25.3,True,18.4,True,80.0,True,42HA10,萬大發電廠,23.978875,121.139639
 2026-12-19,True,24.2,True,17.7,True,90.0,True,42HA10,萬大發電廠,23.978875,121.139639
-2026-12-20,False,,False,17.6,True,94.0,True,42HA10,萬大發電廠,23.978875,121.139639
+2026-12-20,False,17.7,False,13.8,True,92.0,True,42HA10,萬大發電廠,23.978875,121.139639
+2026-12-21,False,19.2,False,10.9,True,92.0,True,42HA10,萬大發電廠,23.978875,121.139639
+2026-12-22,False,,False,11.6,True,93.0,True,42HA10,萬大發電廠,23.978875,121.139639

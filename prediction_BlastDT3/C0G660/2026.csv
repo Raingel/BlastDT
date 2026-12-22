@@ -352,3 +352,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-17,True,21.8,True,20.9,True,85.0,True,C0G660,溪湖,23.94835,120.479122
 2026-12-18,True,27.2,True,21.6,True,84.0,True,C0G660,溪湖,23.94835,120.479122
 2026-12-19,True,24.9,True,21.3,True,83.0,True,C0G660,溪湖,23.94835,120.479122
+2026-12-20,False,18.3,False,15.1,True,77.0,True,C0G660,溪湖,23.94835,120.479122
+2026-12-21,False,21.5,True,16.4,True,69.0,False,C0G660,溪湖,23.94835,120.479122

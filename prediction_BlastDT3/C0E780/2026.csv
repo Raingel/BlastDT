@@ -352,3 +352,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-17,True,22.4,True,19.4,True,91.0,True,C0E780,銅鑼,24.489681,120.790853
 2026-12-18,True,27.5,True,20.3,True,91.0,True,C0E780,銅鑼,24.489681,120.790853
 2026-12-19,True,23.3,True,19.2,True,92.0,True,C0E780,銅鑼,24.489681,120.790853
+2026-12-20,False,14.4,False,12.4,True,92.0,True,C0E780,銅鑼,24.489681,120.790853
+2026-12-21,False,19.0,False,14.2,True,76.0,True,C0E780,銅鑼,24.489681,120.790853
