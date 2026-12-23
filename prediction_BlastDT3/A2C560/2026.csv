@@ -354,4 +354,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-19,True,23.4,True,19.2,True,89.0,True,A2C560,農工中心,24.985917,121.239833
 2026-12-20,False,13.6,False,12.4,True,89.0,True,A2C560,農工中心,24.985917,121.239833
 2026-12-21,False,16.2,False,14.2,True,70.0,False,A2C560,農工中心,24.985917,121.239833
-2026-12-22,False,,False,15.8,True,72.0,False,A2C560,農工中心,24.985917,121.239833
+2026-12-22,False,24.4,True,18.8,True,70.0,False,A2C560,農工中心,24.985917,121.239833
+2026-12-23,False,,False,19.0,True,72.0,False,A2C560,農工中心,24.985917,121.239833

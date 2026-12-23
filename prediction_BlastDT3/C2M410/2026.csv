@@ -354,4 +354,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-19,True,25.0,True,20.5,True,94.0,True,C2M410,馬頭山,23.324361,120.582017
 2026-12-20,True,21.1,True,16.8,True,88.0,True,C2M410,馬頭山,23.324361,120.582017
 2026-12-21,True,23.5,True,17.1,True,82.0,True,C2M410,馬頭山,23.324361,120.582017
-2026-12-22,False,,False,15.0,True,91.0,True,C2M410,馬頭山,23.324361,120.582017
+2026-12-22,True,27.6,True,18.5,True,77.0,True,C2M410,馬頭山,23.324361,120.582017
+2026-12-23,False,,False,16.5,True,94.0,True,C2M410,馬頭山,23.324361,120.582017
