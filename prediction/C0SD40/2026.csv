@@ -356,3 +356,4 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-12-20,True,24.2,True,1.0,81.0,True,1.0,C0SD40,牛頭山,22.676661,121.506944
 2026-12-21,False,20.7,False,0.0,77.0,False,0.0,C0SD40,牛頭山,22.676661,121.506944
 2026-12-22,True,23.6,True,1.0,80.0,True,1.0,C0SD40,牛頭山,22.676661,121.506944
+2026-12-23,False,23.0,False,0.0,87.0,True,1.0,C0SD40,牛頭山,22.676661,121.506944
