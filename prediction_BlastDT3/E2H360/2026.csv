@@ -356,4 +356,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-21,False,12.4,False,12.8,True,90.0,True,E2H360,蓮華池,23.918333,120.885278
 2026-12-22,True,21.4,True,15.2,True,86.0,True,E2H360,蓮華池,23.918333,120.885278
 2026-12-23,True,25.6,True,18.0,True,86.0,True,E2H360,蓮華池,23.918333,120.885278
-2026-12-24,False,,False,16.9,True,98.0,True,E2H360,蓮華池,23.918333,120.885278
+2026-12-24,True,24.4,True,19.2,True,92.0,True,E2H360,蓮華池,23.918333,120.885278
+2026-12-25,False,,False,18.2,True,98.0,True,E2H360,蓮華池,23.918333,120.885278

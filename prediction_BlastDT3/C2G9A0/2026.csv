@@ -356,4 +356,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-21,True,21.6,True,14.8,True,78.0,True,C2G9A0,畜試所彰化,23.86045,120.557964
 2026-12-22,True,24.2,True,17.6,True,79.0,True,C2G9A0,畜試所彰化,23.86045,120.557964
 2026-12-23,True,26.6,True,21.0,True,80.0,True,C2G9A0,畜試所彰化,23.86045,120.557964
-2026-12-24,False,,False,20.7,True,88.0,True,C2G9A0,畜試所彰化,23.86045,120.557964
+2026-12-24,True,27.7,True,22.3,True,82.0,True,C2G9A0,畜試所彰化,23.86045,120.557964
+2026-12-25,False,,False,20.2,True,95.0,True,C2G9A0,畜試所彰化,23.86045,120.557964
