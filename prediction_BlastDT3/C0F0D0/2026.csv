@@ -359,4 +359,5 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-24,False,9.3,False,5.7,True,91.0,True,C0F0D0,審馬陣,24.381675,121.4203
 2026-12-25,False,9.9,False,5.1,True,90.0,True,C0F0D0,審馬陣,24.381675,121.4203
 2026-12-26,False,3.9,False,2.1,True,100.0,True,C0F0D0,審馬陣,24.381675,121.4203
-2026-12-27,False,,False,,False,,False,C0F0D0,審馬陣,24.381675,121.4203
+2026-12-27,False,,False,2.5,True,98.5,True,C0F0D0,審馬陣,24.381675,121.4203
+2026-12-28,False,,False,2.9,True,97.0,True,C0F0D0,審馬陣,24.381675,121.4203
