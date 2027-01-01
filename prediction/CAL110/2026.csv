@@ -364,4 +364,4 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-12-28,False,20.0,False,0.0,69.0,False,0.0,CAL110,布袋國中,23.35893,120.18026
 2026-12-29,False,20.5,False,0.0,88.0,True,1.0,CAL110,布袋國中,23.35893,120.18026
 2026-12-30,False,20.9,False,0.0,91.0,True,1.0,CAL110,布袋國中,23.35893,120.18026
-2026-12-31,,,,,96.0,True,1.0,CAL110,布袋國中,23.35893,120.18026
+2026-12-31,False,27.5,True,1.0,79.0,False,0.0,CAL110,布袋國中,23.35893,120.18026
