@@ -363,3 +363,4 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-28,True,22.75,True,17.9,True,81.0,True,C0V350,溪埔,22.738578,120.446797
 2026-12-29,True,27.0,True,19.8,True,83.0,True,C0V350,溪埔,22.738578,120.446797
 2026-12-30,True,27.6,True,20.0,True,87.0,True,C0V350,溪埔,22.738578,120.446797
+2026-12-31,False,30.2,True,21.6,True,71.0,False,C0V350,溪埔,22.738578,120.446797

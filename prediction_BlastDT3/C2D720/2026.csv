@@ -363,4 +363,4 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-28,True,22.7,True,12.9,True,84.0,True,C2D720,關西工作站,24.757275,121.184792
 2026-12-29,False,17.1,False,14.7,True,97.0,True,C2D720,關西工作站,24.757275,121.184792
 2026-12-30,False,20.5,False,16.7,True,97.0,True,C2D720,關西工作站,24.757275,121.184792
-2026-12-31,False,,False,16.4,True,99.0,True,C2D720,關西工作站,24.757275,121.184792
+2026-12-31,True,27.4,True,18.8,True,88.0,True,C2D720,關西工作站,24.757275,121.184792

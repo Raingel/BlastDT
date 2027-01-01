@@ -363,3 +363,4 @@ Date,BlastDT3,TxMaxAbs,TxMaxAbs_condition,Tx,Tx_condition,RH,RH_condition,站號
 2026-12-28,True,21.8,True,16.2,True,76.0,True,C0H890,埔里,23.972169,120.952425
 2026-12-29,False,20.5,False,16.9,True,89.0,True,C0H890,埔里,23.972169,120.952425
 2026-12-30,True,25.7,True,19.5,True,83.0,True,C0H890,埔里,23.972169,120.952425
+2026-12-31,False,26.0,True,18.8,True,72.0,False,C0H890,埔里,23.972169,120.952425
