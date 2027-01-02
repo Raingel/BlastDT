@@ -364,4 +364,4 @@ Date,nian_prediction,TxMaxAbs,TxMaxAbs_condition,TxMaxAbs_condition_rolling,RH,R
 2026-12-28,False,21.6,False,0.0,69.0,False,0.0,C0AC60,三峽,24.934969,121.367013
 2026-12-29,False,18.5,False,0.0,95.0,True,1.0,C0AC60,三峽,24.934969,121.367013
 2026-12-30,False,22.0,False,0.0,94.0,True,1.0,C0AC60,三峽,24.934969,121.367013
-2026-12-31,,,,,86.0,True,1.0,C0AC60,三峽,24.934969,121.367013
+2026-12-31,False,19.3,False,0.0,86.0,True,1.0,C0AC60,三峽,24.934969,121.367013
